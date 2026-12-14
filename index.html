@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fatih Store | Çoklu Oyun Merkezi &amp; Dijital Vitrin</title>
+  <title>Fatih Store | Çoklu Oyun Merkezi, Ücretsiz Araçlar &amp; Cüzdan</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,10 +17,6 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
             display: ['Space Grotesk', 'sans-serif'],
-          },
-          colors: {
-            obsidian: '#08080e',
-            surface: '#12121f',
           }
         }
       }
@@ -29,15 +25,15 @@
   <style>
     body {
       background:
-        radial-gradient(circle at 15% 0%, rgba(139, 92, 246, 0.24), transparent 42%),
-        radial-gradient(circle at 88% 12%, rgba(236, 72, 153, 0.14), transparent 38%),
-        radial-gradient(circle at 50% 100%, rgba(79, 70, 229, 0.16), transparent 45%),
-        #08080e;
+        radial-gradient(circle at 14% 0%, rgba(139, 92, 246, 0.25), transparent 42%),
+        radial-gradient(circle at 88% 12%, rgba(236, 72, 153, 0.16), transparent 38%),
+        radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.12), transparent 45%),
+        #07070d;
       color: #f5f5fa;
       min-height: 100vh;
     }
     .glass {
-      background: rgba(18, 18, 31, 0.84);
+      background: rgba(17, 17, 30, 0.85);
       backdrop-filter: blur(16px);
       border: 1px solid rgba(167, 139, 250, 0.22);
     }
@@ -47,30 +43,30 @@
   </style>
 </head>
 <body class="antialiased selection:bg-violet-600 selection:text-white">
-  <!-- Üst Kampanya Bandı -->
-  <div class="bg-gradient-to-r from-violet-700 via-fuchsia-600 to-indigo-700 text-white text-xs font-semibold py-2 px-4 text-center">
-    ⚡ Fatih Store Sezon Dropu • Anında Teslimat Akışı • Kart &amp; Kod Ödeme Modu Aktif
+  <div class="bg-gradient-to-r from-violet-700 via-fuchsia-600 to-emerald-600 text-white text-xs font-semibold py-2 px-4 text-center">
+    ⚡ Fatih Store v3 • PUBG FPS Artırıcı • Ücretsiz Nick &amp; Çeviri • IBAN Çekim &amp; Transfer Aktif
   </div>
 
   <header class="sticky top-0 z-40 glass border-b border-white/10">
     <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-indigo-600 flex items-center justify-center glow-btn">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-emerald-500 flex items-center justify-center glow-btn">
           <i data-lucide="crown" class="w-5 h-5 text-white"></i>
         </div>
         <div>
           <div class="flex items-center gap-2">
             <span class="font-display text-lg font-bold tracking-tight leading-none">Fatih Store</span>
-            <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-semibold">ONLINE</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-semibold">LIVE</span>
           </div>
-          <span class="text-xs text-zinc-400">Çoklu Oyun Merkezi &amp; Dijital Vitrin</span>
+          <span class="text-xs text-zinc-400">Oyun Vitrini • Bedava Araçlar • Cüzdan</span>
         </div>
       </div>
 
-      <nav class="flex items-center gap-1.5 text-sm">
-        <button onclick="switchTab('store')" id="tab-store" class="px-3.5 py-2 rounded-xl font-medium bg-violet-600 text-white">Vitrin</button>
-        <button onclick="switchTab('wallet')" id="tab-wallet" class="px-3.5 py-2 rounded-xl font-medium text-zinc-300 hover:bg-white/5">Siparişler</button>
-        <button onclick="openAdminGate()" id="tab-admin" class="px-3.5 py-2 rounded-xl font-medium text-amber-300 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 flex items-center gap-1.5">
+      <nav class="flex flex-wrap items-center gap-1.5 text-sm">
+        <button onclick="switchTab('store')" id="tab-store" class="px-3 py-2 rounded-xl font-medium bg-violet-600 text-white">Vitrin</button>
+        <button onclick="switchTab('tools')" id="tab-tools" class="px-3 py-2 rounded-xl font-medium text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 hover:bg-emerald-500/20">Bedava Araçlar</button>
+        <button onclick="switchTab('wallet')" id="tab-wallet" class="px-3 py-2 rounded-xl font-medium text-zinc-300 hover:bg-white/5">Cüzdan &amp; Transfer</button>
+        <button onclick="openAdminGate()" id="tab-admin" class="px-3 py-2 rounded-xl font-medium text-amber-300 bg-amber-500/10 border border-amber-500/25 hover:bg-amber-500/20 flex items-center gap-1.5">
           <i data-lucide="shield" class="w-4 h-4"></i> Admin
         </button>
       </nav>
@@ -78,7 +74,7 @@
   </header>
 
   <main class="max-w-6xl mx-auto px-4 py-6 space-y-7">
-    <!-- AdSense Alanı -->
+    <!-- AdSense -->
     <section class="glass rounded-2xl p-3.5 text-center border-dashed border-violet-400/35">
       <p class="text-[10px] uppercase tracking-widest text-zinc-400">Sponsorlu Alan • Google AdSense</p>
       <p id="adsense-status-text" class="text-xs text-violet-300 mt-0.5">Publisher ID girildiğinde otomatik aktifleşir.</p>
@@ -86,114 +82,207 @@
 
     <!-- VİTRİN -->
     <section id="view-store" class="space-y-6">
-      <div class="glass rounded-3xl p-6 md:p-8 relative overflow-hidden">
-        <div class="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div class="glass rounded-3xl p-6 md:p-8 space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div class="space-y-3 max-w-2xl">
             <div class="flex flex-wrap gap-2">
-              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-violet-500/20 text-violet-200 border border-violet-400/30">Valorant • CS2 • PUBG</span>
-              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-fuchsia-500/20 text-fuchsia-200 border border-fuchsia-400/30">Hatasız Hızlı Checkout</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">PUBG FPS Artırıcı</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-violet-500/20 text-violet-200 border border-violet-400/30">Nick Yapıcı &amp; Çeviri</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-fuchsia-500/20 text-fuchsia-200 border border-fuchsia-400/30">Kart / Play Kod / IBAN</span>
             </div>
             <h1 class="font-display text-3xl md:text-5xl font-bold tracking-tight leading-tight">
-              Rekabetçi Paketler &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400">VIP Dijital Drops</span>
+              Fatih Store <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-fuchsia-400 to-emerald-300">Oyun Merkezi</span>
             </h1>
             <p class="text-zinc-300 text-sm md:text-base">
-              Kart numarası, Play/Hediye kodu veya bağlı ödeme linkiyle tek tıkla sipariş oluştur. Tüm ürünleri Admin panelinden anında düzenleyebilirsin.
+              Paketleri kart, Play/Hediye kodu veya bağlı linkle saniyeler içinde al; kazancını cüzdanından IBAN'a çek.
             </p>
           </div>
 
-          <div class="grid grid-cols-3 gap-2.5 shrink-0 text-center">
-            <div class="rounded-2xl bg-black/35 border border-white/10 px-4 py-3">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 shrink-0 text-center">
+            <div class="rounded-2xl bg-black/40 border border-white/10 px-3.5 py-3">
               <p id="hero-products" class="font-display text-xl font-bold text-white">0</p>
               <p class="text-[11px] text-zinc-400">Ürün</p>
             </div>
-            <div class="rounded-2xl bg-black/35 border border-white/10 px-4 py-3">
-              <p id="hero-orders" class="font-display text-xl font-bold text-emerald-400">0</p>
+            <div class="rounded-2xl bg-black/40 border border-white/10 px-3.5 py-3">
+              <p id="hero-orders" class="font-display text-xl font-bold text-violet-300">0</p>
               <p class="text-[11px] text-zinc-400">Sipariş</p>
             </div>
-            <div class="rounded-2xl bg-black/35 border border-white/10 px-4 py-3">
-              <p id="hero-revenue" class="font-display text-xl font-bold text-violet-300">₺0</p>
-              <p class="text-[11px] text-zinc-400">Hacim</p>
+            <div class="rounded-2xl bg-black/40 border border-white/10 px-3.5 py-3">
+              <p id="hero-balance" class="font-display text-xl font-bold text-emerald-400">₺0</p>
+              <p class="text-[11px] text-zinc-400">Bakiye</p>
+            </div>
+            <div class="rounded-2xl bg-black/40 border border-white/10 px-3.5 py-3">
+              <p id="hero-withdrawn" class="font-display text-xl font-bold text-amber-300">₺0</p>
+              <p class="text-[11px] text-zinc-400">Çekilen</p>
             </div>
           </div>
         </div>
 
-        <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center">
+        <div class="flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center">
           <div id="game-filters" class="flex flex-wrap gap-2"></div>
-          <div class="relative sm:w-64">
-            <input id="search-input" oninput="renderProducts()" type="text" placeholder="Paket veya oyun ara..." class="w-full rounded-xl bg-black/45 border border-white/15 px-3.5 py-2 text-sm outline-none focus:border-violet-400" />
-          </div>
+          <input id="search-input" oninput="renderProducts()" type="text" placeholder="Paket veya oyun ara..." class="sm:w-64 rounded-xl bg-black/45 border border-white/15 px-3.5 py-2 text-sm outline-none focus:border-violet-400" />
         </div>
       </div>
 
       <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
     </section>
 
-    <!-- SİPARİŞLER -->
-    <section id="view-wallet" class="hidden space-y-5">
-      <div class="glass rounded-2xl p-6 flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <h2 class="font-display text-2xl font-bold">Sipariş &amp; Makbuz Geçmişi</h2>
-          <p class="text-sm text-zinc-400">Kart, Play/Hediye Kodu veya yönlendirme ile tamamlanan işlemler.</p>
+    <!-- BEDAVA ARAÇLAR -->
+    <section id="view-tools" class="hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <!-- Nick Yapıcı -->
+        <div class="glass rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-xl font-bold text-emerald-300">Ücretsiz Nick Yapıcı</h2>
+            <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300">BEDAVA</span>
+          </div>
+          <div class="flex gap-2">
+            <input id="nick-base" type="text" value="Fatih" placeholder="İsim veya etiket yaz..." class="flex-1 rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-emerald-400" />
+            <button onclick="generateNicks()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 font-semibold text-sm">Üret</button>
+          </div>
+          <div id="nick-list" class="space-y-2"></div>
         </div>
-        <a id="tip-link-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-sm font-semibold">Destek Linki</a>
+
+        <!-- Hızlı Çeviri -->
+        <div class="glass rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-xl font-bold text-violet-300">Ücretsiz Çeviri Aracı</h2>
+            <select id="tr-lang" class="rounded-lg bg-black/50 border border-white/15 px-2.5 py-1.5 text-xs outline-none">
+              <option value="en">İngilizce (EN)</option>
+              <option value="es">İspanyolca (ES)</option>
+              <option value="de">Almanca (DE)</option>
+              <option value="ru">Rusça (RU)</option>
+              <option value="ar">Arapça (AR)</option>
+            </select>
+          </div>
+          <textarea id="tr-input" rows="3" placeholder="Çevirmek istediğin cümleyi yaz (ör. Rush B, drop me weapon)..." class="w-full rounded-xl bg-black/50 border border-white/15 p-3 text-sm outline-none focus:border-violet-400"></textarea>
+          <div class="flex items-center gap-2">
+            <button onclick="translateText()" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 font-semibold text-sm">Çevir</button>
+            <button onclick="copyTranslation()" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-xs">Kopyala</button>
+          </div>
+          <div id="tr-output" class="rounded-xl bg-black/45 border border-white/10 p-3.5 text-sm text-emerald-300 min-h-[56px]">Çeviri burada görünür.</div>
+        </div>
+
+        <!-- Sens & DPI Hesaplayıcı -->
+        <div class="glass rounded-2xl p-6 space-y-4">
+          <h2 class="font-display text-xl font-bold">eDPI / Hassasiyet Hesaplayıcı</h2>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="text-xs text-zinc-400">Mouse DPI</label>
+              <input id="calc-dpi" oninput="calcEdpi()" type="number" value="800" class="w-full mt-1 rounded-xl bg-black/50 border border-white/15 px-3 py-2 text-sm" />
+            </div>
+            <div>
+              <label class="text-xs text-zinc-400">Oyun İçi Sens</label>
+              <input id="calc-sens" oninput="calcEdpi()" type="number" step="0.05" value="0.45" class="w-full mt-1 rounded-xl bg-black/50 border border-white/15 px-3 py-2 text-sm" />
+            </div>
+          </div>
+          <div id="calc-result" class="rounded-xl bg-black/40 border border-white/10 p-3.5 text-sm text-violet-200">eDPI: 360 • Dengeli Rekabetçi</div>
+        </div>
+
+        <!-- Günlük Bedava Drop Çarkı -->
+        <div class="glass rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-xl font-bold text-fuchsia-300">Günlük Bedava Drop</h2>
+            <span class="text-xs text-zinc-400">Ücretsiz</span>
+          </div>
+          <p class="text-sm text-zinc-300">Şansını dene; anında indirim kodu, FPS rehberi veya rozet kazan.</p>
+          <button onclick="spinFreeDrop()" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-fuchsia-600 to-violet-600 font-semibold text-sm glow-btn">Bedava Drop Aç</button>
+          <div id="drop-result" class="rounded-xl bg-black/40 border border-white/10 p-3.5 text-sm text-amber-300">Henüz drop açılmadı.</div>
+        </div>
       </div>
-      <div id="order-log" class="space-y-2.5"></div>
     </section>
 
-    <!-- ADMİN PANELİ -->
+    <!-- CÜZDAN & TRANSFER -->
+    <section id="view-wallet" class="hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="glass rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-display text-2xl font-bold text-emerald-400">Para Gönder / IBAN Çekim</h2>
+              <p class="text-xs text-zinc-400">Gelen ödemeleri kendi IBAN'ına veya cüzdanına aktar.</p>
+            </div>
+            <span id="wallet-balance-badge" class="px-3 py-1.5 rounded-xl bg-emerald-500/20 text-emerald-300 font-bold text-sm">₺0</span>
+          </div>
+
+          <div class="space-y-3">
+            <input id="wd-name" type="text" placeholder="Alıcı Ad Soyad (ör. Fatih ...)" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-emerald-400" />
+            <input id="wd-iban" type="text" placeholder="TR00 0000 0000 0000 0000 0000 00" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-emerald-400" />
+            <div class="flex gap-2">
+              <input id="wd-amount" type="number" min="1" placeholder="Tutar (TL)" class="flex-1 rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-emerald-400" />
+              <button onclick="requestWithdrawal()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 font-semibold text-sm">Transfer Et</button>
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-400">
+            <span>Test için manuel bakiye eklemek istersen Admin'i kullan.</span>
+            <a id="tip-link-btn" href="#" target="_blank" rel="noopener noreferrer" class="text-violet-300 underline">Destek Linki</a>
+          </div>
+        </div>
+
+        <div class="glass rounded-2xl p-6 space-y-3">
+          <h3 class="font-display text-lg font-bold">Transfer / Çekim Talepleri</h3>
+          <div id="withdrawal-log" class="space-y-2 text-sm"></div>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl p-6 space-y-3">
+        <h3 class="font-display text-lg font-bold">Sipariş &amp; Makbuz Geçmişi</h3>
+        <div id="order-log" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <!-- ADMİN -->
     <section id="view-admin" class="hidden space-y-6">
       <div class="glass rounded-2xl p-6 space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
           <div>
             <h2 class="font-display text-2xl font-bold text-amber-300">Fatih Store Admin Paneli</h2>
-            <p class="text-sm text-zinc-400">Ürün ekle, sil, fiyat/link değiştir, AdSense bağla ve Admin PIN güncelle.</p>
+            <p class="text-sm text-zinc-400">Ürün, bakiye, çekim onayı, AdSense ve PIN yönetimi.</p>
           </div>
-          <div class="flex gap-2">
-            <button onclick="downloadLiveHtml()" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 text-sm font-semibold">index.html İndir</button>
-            <button onclick="lockAdmin()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-sm">Çıkış</button>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="addManualBalance()" class="px-3.5 py-2 rounded-xl bg-emerald-600/25 border border-emerald-500/40 text-emerald-200 text-xs font-semibold">+₺250 Test Bakiye</button>
+            <button onclick="downloadLiveHtml()" class="px-3.5 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 text-xs font-semibold">index.html İndir</button>
+            <button onclick="lockAdmin()" class="px-3.5 py-2 rounded-xl bg-white/10 text-xs">Çıkış</button>
           </div>
         </div>
 
-        <!-- Yeni Ürün Ekle -->
         <div class="rounded-2xl bg-black/35 border border-white/10 p-4 space-y-3">
           <h3 class="font-display font-bold text-base">Yeni Ürün Ekle</h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-            <input id="new-title" type="text" placeholder="Ürün adı" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400" />
-            <select id="new-game" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400">
+            <input id="new-title" type="text" placeholder="Ürün adı" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm" />
+            <select id="new-game" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm">
+              <option>PUBG</option>
               <option>Valorant</option>
               <option>CS2</option>
-              <option>PUBG</option>
               <option>Genel</option>
             </select>
-            <input id="new-price" type="number" min="1" placeholder="Fiyat (TL)" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400" />
-            <input id="new-badge" type="text" placeholder="Rozet (örn: VIP)" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400" />
+            <input id="new-price" type="number" min="1" placeholder="Fiyat (TL)" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm" />
+            <input id="new-badge" type="text" placeholder="Rozet (örn: FPS+)" class="rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm" />
             <button onclick="addProduct()" class="rounded-xl bg-emerald-600 hover:bg-emerald-500 font-semibold text-sm py-2">+ Ekle</button>
           </div>
-          <input id="new-desc" type="text" placeholder="Kısa açıklama..." class="w-full rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400" />
+          <input id="new-desc" type="text" placeholder="Kısa açıklama..." class="w-full rounded-xl bg-black/50 border border-white/10 px-3 py-2 text-sm" />
         </div>
 
-        <!-- Genel Ayarlar -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div>
             <label class="block text-xs text-zinc-400 mb-1">Google AdSense Publisher ID</label>
-            <input id="cfg-adsense" type="text" placeholder="ca-pub-..." class="w-full rounded-xl bg-black/45 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400" />
+            <input id="cfg-adsense" type="text" placeholder="ca-pub-..." class="w-full rounded-xl bg-black/45 border border-white/10 px-3 py-2 text-sm" />
           </div>
           <div>
             <label class="block text-xs text-zinc-400 mb-1">Destek / Bağış Linki</label>
-            <input id="cfg-tip" type="url" placeholder="https://shopier.com/..." class="w-full rounded-xl bg-black/45 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400" />
+            <input id="cfg-tip" type="url" placeholder="https://shopier.com/..." class="w-full rounded-xl bg-black/45 border border-white/10 px-3 py-2 text-sm" />
           </div>
           <div>
             <label class="block text-xs text-zinc-400 mb-1">Admin PIN Kodu</label>
-            <input id="cfg-pin" type="text" placeholder="2026" class="w-full rounded-xl bg-black/45 border border-white/10 px-3 py-2 text-sm outline-none focus:border-violet-400" />
+            <input id="cfg-pin" type="text" placeholder="2026" class="w-full rounded-xl bg-black/45 border border-white/10 px-3 py-2 text-sm" />
           </div>
         </div>
 
-        <!-- Mevcut Ürünleri Düzenle -->
         <div id="admin-products" class="space-y-3"></div>
 
         <div class="flex flex-wrap items-center gap-3">
-          <button onclick="saveAdminAll()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 font-semibold text-sm">Tüm Değişiklikleri Kaydet</button>
-          <button onclick="resetStore()" class="px-4 py-2.5 rounded-xl bg-rose-600/20 border border-rose-500/40 text-rose-200 text-sm">Varsayılana Sıfırla</button>
+          <button onclick="saveAdminAll()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 font-semibold text-sm">Kaydet</button>
+          <button onclick="resetStore()" class="px-4 py-2.5 rounded-xl bg-rose-600/20 border border-rose-500/40 text-rose-200 text-sm">Sıfırla</button>
           <span id="admin-toast" class="text-sm text-emerald-400 hidden">Kaydedildi.</span>
         </div>
       </div>
@@ -209,7 +298,7 @@
     </div>
   </footer>
 
-  <!-- ÖDEME MODALI (Hatasız Kart / Play Kod / Link) -->
+  <!-- ÖDEME MODALI -->
   <div id="checkout-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4">
     <div class="glass max-w-md w-full rounded-3xl p-6 space-y-4">
       <div class="flex items-start justify-between gap-3">
@@ -228,36 +317,35 @@
       </div>
 
       <div id="pay-fields-card" class="space-y-2.5">
-        <input id="co-card" oninput="formatCard(this)" type="text" placeholder="Kart Numarası (ör. 4543 6000 1234 5678)" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-violet-400" />
+        <input id="co-card" oninput="formatCard(this)" type="text" placeholder="Kart Numarası (ör. 4543 6000 1234 5678)" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none" />
         <div class="grid grid-cols-2 gap-2.5">
-          <input id="co-exp" type="text" placeholder="AA/YY (12/28)" class="rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-violet-400" />
-          <input id="co-cvv" type="text" placeholder="CVV (123)" class="rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-violet-400" />
+          <input id="co-exp" type="text" placeholder="AA/YY (12/28)" class="rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none" />
+          <input id="co-cvv" type="text" placeholder="CVV (123)" class="rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none" />
         </div>
       </div>
 
       <div id="pay-fields-code" class="hidden space-y-2.5">
-        <input id="co-code" type="text" placeholder="Google Play / Hediye Kodu (ör. GP-9988-TR)" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-violet-400" />
-        <p class="text-[11px] text-zinc-400">Kod girildiğinde sipariş anında onaylanır ve makbuz oluşturulur.</p>
+        <input id="co-code" type="text" placeholder="Google Play / Hediye Kodu (ör. GP-9988-TR)" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none" />
       </div>
 
-      <div id="pay-fields-link" class="hidden space-y-2.5">
+      <div id="pay-fields-link" class="hidden">
         <p id="co-link-info" class="text-xs text-zinc-300 rounded-xl bg-black/40 p-3 border border-white/10"></p>
       </div>
 
-      <input id="co-contact" type="text" placeholder="E-posta veya Discord/Kullanıcı adı (teslimat için)" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-violet-400" />
+      <input id="co-contact" type="text" placeholder="E-posta veya Discord (teslimat için)" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none" />
 
-      <button onclick="confirmOrder()" class="w-full py-3 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:opacity-95 font-bold text-sm glow-btn">
-        Ödemeyi Onayla &amp; Sipariş Oluştur
+      <button onclick="confirmOrder()" class="w-full py-3 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 font-bold text-sm glow-btn">
+        Ödemeyi Onayla
       </button>
     </div>
   </div>
 
-  <!-- ADMİN GİRİŞ MODALI -->
+  <!-- ADMİN GİRİŞ -->
   <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4">
     <div class="glass max-w-sm w-full rounded-2xl p-6 space-y-4">
       <h3 class="font-display text-lg font-bold">Admin Girişi</h3>
       <p class="text-xs text-zinc-400">Varsayılan PIN: <span class="text-amber-300 font-semibold">2026</span></p>
-      <input id="admin-pin-input" type="password" placeholder="PIN kodunu gir" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none focus:border-amber-400" />
+      <input id="admin-pin-input" type="password" placeholder="PIN gir" class="w-full rounded-xl bg-black/50 border border-white/15 px-3.5 py-2.5 text-sm outline-none" />
       <p id="admin-pin-err" class="text-xs text-rose-400 hidden">PIN hatalı.</p>
       <div class="flex gap-2">
         <button onclick="verifyAdminPin()" class="flex-1 py-2.5 rounded-xl bg-amber-500 text-black font-bold text-sm">Giriş</button>
@@ -266,7 +354,7 @@
     </div>
   </div>
 
-  <!-- POLİTİKA MODALI -->
+  <!-- POLİTİKA -->
   <div id="policy-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4">
     <div class="glass max-w-lg w-full rounded-2xl p-6 space-y-4">
       <div class="flex items-center justify-between">
@@ -279,22 +367,30 @@
   </div>
 
   <script>
-    const STORAGE_KEY = 'fatih_store_v2';
-    const GAMES = ['Tümü', 'Valorant', 'CS2', 'PUBG', 'Genel'];
+    const STORAGE_KEY = 'fatih_store_v3';
+    const GAMES = ['Tümü', 'PUBG', 'Valorant', 'CS2', 'Genel'];
 
     const DEFAULT_PRODUCTS = [
+      { id: 'pubg-fps', game: 'PUBG', title: 'PUBG FPS Artırıcı', price: 179, badge: 'FPS BOOST', desc: 'Gölgelendirme, doku kuyruğu ve kare hızı dengeleme rehberi + hazır profil.', link: '' },
       { id: 'val-aim', game: 'Valorant', title: 'Aim & Crosshair Paketi', price: 149, badge: 'POPÜLER', desc: 'Rekabetçi antrenman rehberi, sens tablosu ve hazır ayarlar.', link: '' },
       { id: 'cs2-cfg', game: 'CS2', title: 'Pro Config & Radar Seti', price: 129, badge: 'YENİ', desc: 'FPS optimizasyon notları, smoke dizilimleri ve launch komutları.', link: '' },
       { id: 'pubg-sens', game: 'PUBG', title: 'Jiroskop & Sekme Rehberi', price: 119, badge: 'TREND', desc: 'Hassasiyet profilleri, dürbün ayarları ve mobil kontrol şablonu.', link: '' },
       { id: 'stream-pack', game: 'Genel', title: 'Yayıncı Overlay & Alert Kiti', price: 199, badge: 'MOR EDIT', desc: 'Sahne geçişleri, sohbet kutusu ve yayın başlangıç ekranı.', link: '' },
-      { id: 'coach-slot', game: 'Valorant', title: '1v1 Analiz & Pozisyon Notu', price: 249, badge: 'VIP', desc: 'Maç tekrarı kontrol listesi ve ekonomi yönetimi dokümanı.', link: '' },
       { id: 'bundle-vip', game: 'Genel', title: 'Fatih Store Tam Arşiv', price: 349, badge: 'EN İYİ DEĞER', desc: 'Tüm oyun rehberleri, güncellemeler ve öncelikli destek.', link: '' },
     ];
 
     const POLICIES = {
-      privacy: { title: 'Gizlilik Politikası', body: 'Ayarlar ve sipariş kayıtları tarayıcınızda (localStorage) tutulur. Reklam gösterimlerinde Google AdSense politikaları geçerlidir.' },
-      terms: { title: 'Kullanım Şartları', body: 'Dijital paketler eğitim/rehber amaçlıdır. Üçüncü parti oyun markaları ilgili hak sahiplerine aittir.' },
-      refund: { title: 'İade & İletişim', body: 'İade ve teslimat talepleri bağlı ödeme sağlayıcısı veya iletişim kanalı üzerinden değerlendirilir.' },
+      privacy: { title: 'Gizlilik Politikası', body: 'Ayarlar, siparişler ve IBAN çekim kayıtları tarayıcınızda (localStorage) tutulur.' },
+      terms: { title: 'Kullanım Şartları', body: 'Dijital paketler ve ücretsiz araçlar bilgilendirme amaçlıdır. Üçüncü parti markalar sahiplerine aittir.' },
+      refund: { title: 'İade & İletişim', body: 'İade ve transfer talepleri bağlı ödeme sağlayıcısı veya iletişim kanalı üzerinden değerlendirilir.' },
+    };
+
+    const LOCAL_DICT = {
+      'rush b': 'Hızlı B girin',
+      'drop me weapon': 'Bana silah at',
+      'need healing': 'Can basmam lazım',
+      'good game': 'İyi oyundu',
+      'fps boost': 'FPS artırma',
     };
 
     let state = loadState();
@@ -308,8 +404,12 @@
         pin: '2026',
         adsenseId: '',
         tipUrl: '',
+        balance: 0,
+        withdrawnTotal: 0,
+        ibanProfile: { name: '', iban: '' },
         products: structuredClone(DEFAULT_PRODUCTS),
         orders: [],
+        withdrawals: [],
       };
     }
 
@@ -317,12 +417,14 @@
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return defaultState();
-        const parsed = JSON.parse(raw);
+        const p = JSON.parse(raw);
         return {
           ...defaultState(),
-          ...parsed,
-          products: Array.isArray(parsed.products) && parsed.products.length ? parsed.products : structuredClone(DEFAULT_PRODUCTS),
-          orders: Array.isArray(parsed.orders) ? parsed.orders : [],
+          ...p,
+          ibanProfile: { ...defaultState().ibanProfile, ...(p.ibanProfile || {}) },
+          products: Array.isArray(p.products) && p.products.length ? p.products : structuredClone(DEFAULT_PRODUCTS),
+          orders: Array.isArray(p.orders) ? p.orders : [],
+          withdrawals: Array.isArray(p.withdrawals) ? p.withdrawals : [],
         };
       } catch {
         return defaultState();
@@ -334,95 +436,69 @@
     }
 
     function switchTab(tab) {
-      ['store', 'wallet', 'admin'].forEach((t) => {
+      ['store', 'tools', 'wallet', 'admin'].forEach((t) => {
         document.getElementById(`view-${t}`).classList.toggle('hidden', t !== tab);
       });
-      document.getElementById('tab-store').className = tab === 'store'
-        ? 'px-3.5 py-2 rounded-xl font-medium bg-violet-600 text-white'
-        : 'px-3.5 py-2 rounded-xl font-medium text-zinc-300 hover:bg-white/5';
-      document.getElementById('tab-wallet').className = tab === 'wallet'
-        ? 'px-3.5 py-2 rounded-xl font-medium bg-violet-600 text-white'
-        : 'px-3.5 py-2 rounded-xl font-medium text-zinc-300 hover:bg-white/5';
+      document.getElementById('tab-store').className = tab === 'store' ? 'px-3 py-2 rounded-xl font-medium bg-violet-600 text-white' : 'px-3 py-2 rounded-xl font-medium text-zinc-300 hover:bg-white/5';
+      document.getElementById('tab-wallet').className = tab === 'wallet' ? 'px-3 py-2 rounded-xl font-medium bg-violet-600 text-white' : 'px-3 py-2 rounded-xl font-medium text-zinc-300 hover:bg-white/5';
       renderAll();
     }
 
     function openAdminGate() {
-      if (adminUnlocked) {
-        switchTab('admin');
-        return;
-      }
+      if (adminUnlocked) return switchTab('admin');
       document.getElementById('admin-pin-input').value = '';
       document.getElementById('admin-pin-err').classList.add('hidden');
       const m = document.getElementById('admin-modal');
-      m.classList.remove('hidden');
-      m.classList.add('flex');
+      m.classList.remove('hidden'); m.classList.add('flex');
     }
-
     function closeAdminGate() {
       const m = document.getElementById('admin-modal');
-      m.classList.add('hidden');
-      m.classList.remove('flex');
+      m.classList.add('hidden'); m.classList.remove('flex');
     }
-
     function verifyAdminPin() {
-      const val = document.getElementById('admin-pin-input').value.trim();
-      if (val === String(state.pin || '2026')) {
-        adminUnlocked = true;
-        closeAdminGate();
-        switchTab('admin');
+      if (document.getElementById('admin-pin-input').value.trim() === String(state.pin || '2026')) {
+        adminUnlocked = true; closeAdminGate(); switchTab('admin');
       } else {
         document.getElementById('admin-pin-err').classList.remove('hidden');
       }
     }
-
-    function lockAdmin() {
-      adminUnlocked = false;
-      switchTab('store');
-    }
+    function lockAdmin() { adminUnlocked = false; switchTab('store'); }
 
     function renderFilters() {
-      const el = document.getElementById('game-filters');
-      el.innerHTML = GAMES.map((g) => `
+      document.getElementById('game-filters').innerHTML = GAMES.map((g) => `
         <button onclick="setGame('${g}')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold border ${
           selectedGame === g ? 'bg-violet-600 border-violet-400 text-white' : 'bg-white/5 border-white/10 text-zinc-300 hover:bg-white/10'
         }">${g}</button>
       `).join('');
     }
-
-    function setGame(g) {
-      selectedGame = g;
-      renderFilters();
-      renderProducts();
-    }
+    function setGame(g) { selectedGame = g; renderFilters(); renderProducts(); }
 
     function renderProducts() {
       const q = (document.getElementById('search-input')?.value || '').toLowerCase().trim();
       const list = state.products.filter((p) => {
-        const gameOk = selectedGame === 'Tümü' || p.game === selectedGame;
+        const gOk = selectedGame === 'Tümü' || p.game === selectedGame;
         const qOk = !q || p.title.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.game.toLowerCase().includes(q);
-        return gameOk && qOk;
+        return gOk && qOk;
       });
-
       const grid = document.getElementById('product-grid');
       if (!list.length) {
-        grid.innerHTML = '<div class="glass rounded-2xl p-8 col-span-full text-center text-zinc-400">Aramanıza uygun ürün bulunamadı.</div>';
+        grid.innerHTML = '<div class="glass rounded-2xl p-8 col-span-full text-center text-zinc-400">Ürün bulunamadı.</div>';
         return;
       }
-
       grid.innerHTML = list.map((p) => `
         <article class="glass rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-violet-400/50 transition">
           <div class="space-y-2.5">
             <div class="flex items-center justify-between gap-2">
               <div class="flex items-center gap-1.5">
                 <span class="px-2.5 py-1 rounded-md bg-violet-500/20 text-violet-200 text-xs font-semibold">${p.game}</span>
-                ${p.badge ? `<span class="px-2 py-0.5 rounded-md bg-fuchsia-500/20 text-fuchsia-200 text-[10px] font-bold">${p.badge}</span>` : ''}
+                ${p.badge ? `<span class="px-2 py-0.5 rounded-md bg-emerald-500/20 text-emerald-200 text-[10px] font-bold">${p.badge}</span>` : ''}
               </div>
               <span class="font-display text-xl font-bold text-white">₺${Number(p.price || 0)}</span>
             </div>
             <h3 class="font-display text-lg font-bold">${p.title}</h3>
             <p class="text-sm text-zinc-400">${p.desc}</p>
           </div>
-          <button onclick="openCheckout('${p.id}')" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:opacity-95 font-semibold text-sm flex items-center justify-center gap-2 glow-btn">
+          <button onclick="openCheckout('${p.id}')" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 font-semibold text-sm flex items-center justify-center gap-2 glow-btn">
             Hemen Satın Al <i data-lucide="zap" class="w-4 h-4"></i>
           </button>
         </article>
@@ -436,32 +512,23 @@
       checkoutProductId = id;
       document.getElementById('co-title').textContent = p.title;
       document.getElementById('co-price').textContent = `₺${Number(p.price || 0)}`;
-      document.getElementById('co-link-info').textContent = p.link
-        ? `Bağlı ödeme linki: ${p.link}`
-        : 'Bu ürün için özel link girilmemiş; onayladığınızda doğrudan sipariş kaydı oluşturulur.';
+      document.getElementById('co-link-info').textContent = p.link ? `Bağlı link: ${p.link}` : 'Özel link girilmemiş; onayda cüzdana işlenir.';
       setPayMethod('card');
       const m = document.getElementById('checkout-modal');
-      m.classList.remove('hidden');
-      m.classList.add('flex');
+      m.classList.remove('hidden'); m.classList.add('flex');
       lucide.createIcons();
     }
-
     function closeCheckout() {
       const m = document.getElementById('checkout-modal');
-      m.classList.add('hidden');
-      m.classList.remove('flex');
+      m.classList.add('hidden'); m.classList.remove('flex');
     }
-
     function setPayMethod(method) {
       payMethod = method;
       ['card', 'code', 'link'].forEach((k) => {
         document.getElementById(`pay-fields-${k}`).classList.toggle('hidden', k !== method);
-        document.getElementById(`pm-${k}`).className = k === method
-          ? 'py-2 rounded-xl bg-violet-600 text-white'
-          : 'py-2 rounded-xl bg-white/10 text-zinc-300';
+        document.getElementById(`pm-${k}`).className = k === method ? 'py-2 rounded-xl bg-violet-600 text-white' : 'py-2 rounded-xl bg-white/10 text-zinc-300';
       });
     }
-
     function formatCard(input) {
       const digits = input.value.replace(/\D/g, '').slice(0, 16);
       input.value = digits.replace(/(.{4})/g, '$1 ').trim();
@@ -470,7 +537,7 @@
     function confirmOrder() {
       const p = state.products.find((x) => x.id === checkoutProductId);
       if (!p) return;
-
+      const price = Number(p.price || 0);
       const contact = document.getElementById('co-contact').value.trim() || 'Misafir';
       let detail = 'Hızlı Onay';
 
@@ -485,18 +552,97 @@
         detail = 'Shopier/Link';
       }
 
+      state.balance = Number(state.balance || 0) + price;
       state.orders.unshift({
         id: 'FS-' + Math.floor(100000 + Math.random() * 900000),
-        title: p.title,
-        price: Number(p.price || 0),
-        detail,
-        contact,
+        title: p.title, price, detail, contact,
         time: new Date().toLocaleString('tr-TR', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' }),
       });
       saveState();
       closeCheckout();
       renderAll();
-      alert(`Sipariş onaylandı (${p.title} • ${detail}). Siparişler sekmesinden görebilirsin.`);
+      alert(`Sipariş tamamlandı! ₺${price} cüzdanına eklendi.`);
+    }
+
+    function requestWithdrawal() {
+      const name = document.getElementById('wd-name').value.trim() || state.ibanProfile.name || 'Fatih';
+      const iban = (document.getElementById('wd-iban').value.trim() || state.ibanProfile.iban || 'TR00 0000 0000 0000 0000 0000 00').toUpperCase();
+      const amount = Number(document.getElementById('wd-amount').value || 0);
+      if (amount <= 0) return alert('Geçerli bir tutar gir.');
+      if (amount > Number(state.balance || 0)) return alert('Cüzdan bakiyesi yetersiz. Admin panelinden test bakiye ekleyebilir veya satış yapabilirsin.');
+
+      state.ibanProfile = { name, iban };
+      state.balance -= amount;
+      state.withdrawnTotal = Number(state.withdrawnTotal || 0) + amount;
+      state.withdrawals.unshift({
+        id: 'TRF-' + Math.floor(1000 + Math.random() * 9000),
+        name, iban, amount, status: 'Gönderildi (Kayıtlı)',
+        time: new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' }),
+      });
+      document.getElementById('wd-amount').value = '';
+      saveState();
+      renderAll();
+    }
+
+    function addManualBalance() {
+      state.balance = Number(state.balance || 0) + 250;
+      saveState();
+      renderAll();
+    }
+
+    function generateNicks() {
+      const base = (document.getElementById('nick-base').value.trim() || 'Fatih');
+      const styles = [
+        `亗 ${base} 亗`, `xX_${base}_Xx`, `『${base}』FPS`, `๖ۣۜ${base}`,
+        `${base} • 2026`, `vØid ${base}`, `⚡${base}Pro`, `Ɲ𝓸𝓿𝓪 ${base}`,
+      ];
+      document.getElementById('nick-list').innerHTML = styles.map((s) => `
+        <div class="flex items-center justify-between rounded-xl bg-black/45 border border-white/10 px-3.5 py-2 text-sm">
+          <span class="font-semibold text-white">${s}</span>
+          <button onclick="navigator.clipboard?.writeText('${s.replace(/'/g, "\\'")}')" class="text-xs text-emerald-300 hover:underline">Kopyala</button>
+        </div>
+      `).join('');
+    }
+
+    async function translateText() {
+      const text = document.getElementById('tr-input').value.trim();
+      const target = document.getElementById('tr-lang').value;
+      const out = document.getElementById('tr-output');
+      if (!text) return;
+      const low = text.toLowerCase();
+      if (LOCAL_DICT[low]) {
+        out.textContent = LOCAL_DICT[low];
+        return;
+      }
+      out.textContent = 'Çevriliyor...';
+      try {
+        const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=tr|${encodeURIComponent(target)}`);
+        const data = await res.json();
+        out.textContent = data?.responseData?.translatedText || text;
+      } catch {
+        out.textContent = text;
+      }
+    }
+    function copyTranslation() {
+      navigator.clipboard?.writeText(document.getElementById('tr-output').textContent || '');
+    }
+
+    function calcEdpi() {
+      const dpi = Number(document.getElementById('calc-dpi').value || 0);
+      const sens = Number(document.getElementById('calc-sens').value || 0);
+      const edpi = Math.round(dpi * sens);
+      const tag = edpi < 280 ? 'Düşük (Kapsamlı)' : edpi <= 460 ? 'Dengeli Rekabetçi' : 'Yüksek (Hızlı Refleks)';
+      document.getElementById('calc-result').textContent = `eDPI: ${edpi} • ${tag}`;
+    }
+
+    function spinFreeDrop() {
+      const drops = [
+        '🎁 Kod: FATIH10 (%10 İndirim)',
+        '⚡ PUBG FPS Tüyosu: Doku kalitesini Orta, FPS\'i Aşırı yap',
+        '👑 Rozet: Fatih Store Erken Destekçi',
+        '🎯 Crosshair: 1-4-2-2 Beyaz Nokta',
+      ];
+      document.getElementById('drop-result').textContent = drops[Math.floor(Math.random() * drops.length)];
     }
 
     function renderAdmin() {
@@ -504,14 +650,12 @@
       document.getElementById('cfg-adsense').value = state.adsenseId || '';
       document.getElementById('cfg-tip').value = state.tipUrl || '';
       document.getElementById('cfg-pin').value = state.pin || '2026';
-
-      const wrap = document.getElementById('admin-products');
-      wrap.innerHTML = state.products.map((p, i) => `
+      document.getElementById('admin-products').innerHTML = state.products.map((p, i) => `
         <div class="rounded-xl bg-black/35 border border-white/10 p-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5 items-center">
           <input data-idx="${i}" data-f="title" value="${p.title}" class="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 text-xs" />
           <input data-idx="${i}" data-f="game" value="${p.game}" class="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 text-xs" />
           <input data-idx="${i}" data-f="price" type="number" value="${p.price}" class="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 text-xs" />
-          <input data-idx="${i}" data-f="badge" value="${p.badge || ''}" placeholder="Rozet" class="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 text-xs" />
+          <input data-idx="${i}" data-f="badge" value="${p.badge || ''}" class="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 text-xs" />
           <input data-idx="${i}" data-f="link" value="${p.link || ''}" placeholder="Shopier/PayTR URL" class="rounded-lg bg-black/50 border border-white/10 px-2.5 py-1.5 text-xs" />
           <button onclick="removeProduct(${i})" class="rounded-lg bg-rose-600/25 border border-rose-500/40 text-rose-200 text-xs py-1.5">Sil</button>
         </div>
@@ -520,86 +664,75 @@
 
     function addProduct() {
       const title = document.getElementById('new-title').value.trim();
-      const game = document.getElementById('new-game').value;
-      const price = Number(document.getElementById('new-price').value || 99);
-      const badge = document.getElementById('new-badge').value.trim() || 'YENİ';
-      const desc = document.getElementById('new-desc').value.trim() || 'Özel dijital paket.';
       if (!title) return;
-      state.products.unshift({ id: 'p-' + Date.now(), game, title, price, badge, desc, link: '' });
-      document.getElementById('new-title').value = '';
-      document.getElementById('new-price').value = '';
-      document.getElementById('new-badge').value = '';
-      document.getElementById('new-desc').value = '';
-      saveState();
-      renderAll();
+      state.products.unshift({
+        id: 'p-' + Date.now(),
+        game: document.getElementById('new-game').value,
+        title,
+        price: Number(document.getElementById('new-price').value || 99),
+        badge: document.getElementById('new-badge').value.trim() || 'YENİ',
+        desc: document.getElementById('new-desc').value.trim() || 'Özel dijital paket.',
+        link: '',
+      });
+      ['new-title', 'new-price', 'new-badge', 'new-desc'].forEach((id) => (document.getElementById(id).value = ''));
+      saveState(); renderAll();
     }
-
-    function removeProduct(idx) {
-      state.products.splice(idx, 1);
-      saveState();
-      renderAll();
-    }
-
+    function removeProduct(i) { state.products.splice(i, 1); saveState(); renderAll(); }
     function saveAdminAll() {
       document.querySelectorAll('#admin-products [data-idx]').forEach((inp) => {
         const i = Number(inp.getAttribute('data-idx'));
         const f = inp.getAttribute('data-f');
-        if (!state.products[i]) return;
-        state.products[i][f] = f === 'price' ? Number(inp.value || 0) : inp.value.trim();
+        if (state.products[i]) state.products[i][f] = f === 'price' ? Number(inp.value || 0) : inp.value.trim();
       });
       state.adsenseId = document.getElementById('cfg-adsense').value.trim();
       state.tipUrl = document.getElementById('cfg-tip').value.trim();
       state.pin = document.getElementById('cfg-pin').value.trim() || '2026';
-      saveState();
-      applyAdSense();
-      renderAll();
-      const t = document.getElementById('admin-toast');
-      t.classList.remove('hidden');
-      setTimeout(() => t.classList.add('hidden'), 2500);
+      saveState(); applyAdSense(); renderAll();
+      const t = document.getElementById('admin-toast'); t.classList.remove('hidden'); setTimeout(() => t.classList.add('hidden'), 2500);
     }
-
-    function resetStore() {
-      state = defaultState();
-      saveState();
-      applyAdSense();
-      renderAll();
-    }
+    function resetStore() { state = defaultState(); saveState(); applyAdSense(); renderAll(); }
 
     function applyAdSense() {
       const el = document.getElementById('adsense-status-text');
       const id = (state.adsenseId || '').trim();
-      if (!id) {
-        el.textContent = 'Publisher ID girildiğinde otomatik aktifleşir.';
-        return;
-      }
+      if (!id) { el.textContent = 'Publisher ID girildiğinde otomatik aktifleşir.'; return; }
       el.textContent = `Bağlı Yayıncı: ${id}`;
       if (!document.getElementById('adsense-script')) {
         const s = document.createElement('script');
-        s.id = 'adsense-script';
-        s.async = true;
-        s.crossOrigin = 'anonymous';
+        s.id = 'adsense-script'; s.async = true; s.crossOrigin = 'anonymous';
         s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(id)}`;
         document.head.appendChild(s);
       }
     }
 
-    function renderStatsAndOrders() {
-      const total = state.orders.reduce((sum, o) => sum + Number(o.price || 0), 0);
+    function renderStatsAndWallet() {
       document.getElementById('hero-products').textContent = String(state.products.length);
       document.getElementById('hero-orders').textContent = String(state.orders.length);
-      document.getElementById('hero-revenue').textContent = `₺${total}`;
+      document.getElementById('hero-balance').textContent = `₺${Number(state.balance || 0)}`;
+      document.getElementById('hero-withdrawn').textContent = `₺${Number(state.withdrawnTotal || 0)}`;
+      document.getElementById('wallet-balance-badge').textContent = `₺${Number(state.balance || 0)}`;
+
+      if (state.ibanProfile.name && !document.getElementById('wd-name').value) document.getElementById('wd-name').value = state.ibanProfile.name;
+      if (state.ibanProfile.iban && !document.getElementById('wd-iban').value) document.getElementById('wd-iban').value = state.ibanProfile.iban;
 
       const tipBtn = document.getElementById('tip-link-btn');
       tipBtn.href = state.tipUrl || '#';
       tipBtn.classList.toggle('opacity-50', !state.tipUrl);
       tipBtn.classList.toggle('pointer-events-none', !state.tipUrl);
 
-      const log = document.getElementById('order-log');
-      if (!state.orders.length) {
-        log.innerHTML = '<div class="glass rounded-2xl p-6 text-zinc-400 text-sm">Henüz sipariş yok.</div>';
-        return;
-      }
-      log.innerHTML = state.orders.map((o) => `
+      const wLog = document.getElementById('withdrawal-log');
+      wLog.innerHTML = state.withdrawals.length ? state.withdrawals.map((w) => `
+        <div class="rounded-xl bg-black/40 border border-white/10 p-3 flex items-center justify-between">
+          <div>
+            <p class="font-semibold text-white">${w.name} • ₺${w.amount}</p>
+            <p class="text-xs text-zinc-400">${w.iban} • ${w.id}</p>
+          </div>
+          <span class="text-xs text-emerald-300">${w.time}</span>
+        </div>
+      `).join('') : '<p class="text-zinc-500">Henüz transfer kaydı yok.</p>';
+
+      const oLog = document.getElementById('order-log');
+      oLog.innerHTML = state.orders.length ? state.orders.map((o) => `
         <div class="glass rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2 text-sm">
           <div>
             <span class="font-bold text-white">${o.title}</span>
@@ -607,21 +740,18 @@
             <p class="text-xs text-zinc-400">${o.detail} • ${o.contact}</p>
           </div>
           <div class="text-right">
-            <span class="font-bold text-emerald-400">₺${o.price}</span>
+            <span class="font-bold text-emerald-400">+₺${o.price}</span>
             <p class="text-[11px] text-zinc-400">${o.time}</p>
           </div>
         </div>
-      `).join('');
+      `).join('') : '<div class="glass rounded-2xl p-6 text-zinc-400 text-sm">Henüz sipariş yok.</div>';
     }
 
     function downloadLiveHtml() {
       const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
       const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
       const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'index.html';
-      a.click();
+      const a = document.createElement('a'); a.href = url; a.download = 'index.html'; a.click();
       URL.revokeObjectURL(url);
     }
 
@@ -629,25 +759,22 @@
       const item = POLICIES[key];
       document.getElementById('policy-title').textContent = item.title;
       document.getElementById('policy-body').textContent = item.body;
-      const m = document.getElementById('policy-modal');
-      m.classList.remove('hidden');
-      m.classList.add('flex');
+      const m = document.getElementById('policy-modal'); m.classList.remove('hidden'); m.classList.add('flex');
     }
-
     function closePolicy() {
-      const m = document.getElementById('policy-modal');
-      m.classList.add('hidden');
-      m.classList.remove('flex');
+      const m = document.getElementById('policy-modal'); m.classList.add('hidden'); m.classList.remove('flex');
     }
 
     function renderAll() {
       renderFilters();
       renderProducts();
-      renderStatsAndOrders();
+      renderStatsAndWallet();
       renderAdmin();
       lucide.createIcons();
     }
 
+    generateNicks();
+    calcEdpi();
     applyAdSense();
     renderAll();
   </script>
