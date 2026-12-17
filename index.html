@@ -112,21 +112,14 @@
       border-radius: 10px;
       overflow: hidden;
       margin-bottom: 0.9rem;
-      position: relative;
     }
 
-    .video-box video {
+    .video-box video,
+    .video-box iframe {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      border: 0;
       display: block;
-    }
-
-    .video-note {
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: -0.55rem;
-      margin-bottom: 0.85rem;
     }
 
     .badge {
@@ -217,11 +210,18 @@
     const WP_NUMBER = "6285198254217";
     const TIKTOK_URL = "https://www.tiktok.com/@fatihtoprak35";
 
+    /*
+      Nasıl çalışır?
+      - Kendi GitHub depona video yüklersen: videoUrl: "videos/scarface.mp4"
+      - YouTube'a yüklersen: embedUrl: "https://www.youtube.com/embed/VIDEO_ID"
+      - Hiçbiri yoksa kutu boş kalıp bozuk simge göstermez; alttaki TikTok/WhatsApp butonundan video izlenebilir.
+    */
     const listings = [
       {
         badge: "Video İlan #1 • Lv. 70",
         title: "ScarFace Hesabı",
-        videoSrc: "videos/scarface.mp4",
+        videoUrl: "videos/scarface.mp4",
+        embedUrl: "",
         price: "₺2.750",
         trade: "Takas Var / Açık",
         details: [
@@ -235,7 +235,8 @@
       {
         badge: "Video İlan #2 • Lv. 68",
         title: "Wizard Hesabı (10. Sezon Fatih)",
-        videoSrc: "videos/wizard.mp4",
+        videoUrl: "videos/wizard.mp4",
+        embedUrl: "",
         price: "₺2.250",
         trade: "Takas Var / Açık",
         details: [
@@ -249,7 +250,8 @@
       {
         badge: "Video İlan #3 • Video İnceleme",
         title: "Dalgaların Şefkati M416 Hesabı",
-        videoSrc: "videos/dalgalarin-sefkati.mov",
+        videoUrl: "videos/dalgalarin-sefkati.mov",
+        embedUrl: "",
         price: "₺1.350",
         trade: "Takas Var / Açık",
         details: [
@@ -268,14 +270,24 @@
       const msg = encodeURIComponent(`Merhaba, Fatih Store'daki "${item.title}" (${item.price} / ${item.trade}) ilanı için yazıyorum.`);
       const waLink = `https://wa.me/${WP_NUMBER}?text=${msg}`;
 
+      let mediaHtml = "";
+      if (item.embedUrl) {
+        mediaHtml = `
+          <div class="video-box">
+            <iframe src="${item.embedUrl}" allowfullscreen loading="lazy"></iframe>
+          </div>`;
+      } else if (item.videoUrl) {
+        mediaHtml = `
+          <div class="video-box">
+            <video src="${item.videoUrl}" controls preload="metadata" playsinline onerror="this.parentElement.style.display='none'"></video>
+          </div>`;
+      }
+
       const card = document.createElement("div");
       card.className = "card";
       card.innerHTML = `
         <div>
-          <div class="video-box">
-            <video src="${item.videoSrc}" controls preload="metadata" playsinline></video>
-          </div>
-          <div class="video-note">Video dosyası: <strong>${item.videoSrc}</strong></div>
+          ${mediaHtml}
           <span class="badge">${item.badge}</span>
           <h2>${item.title}</h2>
           <ul class="details">
