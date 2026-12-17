@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fatih Store | PUBG Mobile Satış & Takas</title>
+  <title>Fatih Store | PUBG Mobile Satış &amp; Takas</title>
   <style>
     :root {
       --bg: #0f0c1d;
@@ -29,7 +29,7 @@
       padding: 2rem 1rem;
       text-align: center;
       border-bottom: 1px solid var(--border);
-      background: rgba(15, 12, 29, 0.85);
+      background: rgba(15, 12, 29, 0.88);
       backdrop-filter: blur(8px);
       position: sticky;
       top: 0;
@@ -84,7 +84,7 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       gap: 1.5rem;
     }
 
@@ -102,6 +102,31 @@
     .card:hover {
       transform: translateY(-4px);
       border-color: var(--accent);
+    }
+
+    .video-box {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0d0a1a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 0.9rem;
+      position: relative;
+    }
+
+    .video-box video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .video-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: -0.55rem;
+      margin-bottom: 0.85rem;
     }
 
     .badge {
@@ -194,8 +219,9 @@
 
     const listings = [
       {
-        badge: "İlan #1 • Lv. 70",
+        badge: "Video İlan #1 • Lv. 70",
         title: "ScarFace Hesabı",
+        videoSrc: "videos/scarface.mp4",
         price: "₺2.750",
         trade: "Takas Var / Açık",
         details: [
@@ -207,8 +233,9 @@
         ]
       },
       {
-        badge: "İlan #2 • Lv. 68",
+        badge: "Video İlan #2 • Lv. 68",
         title: "Wizard Hesabı (10. Sezon Fatih)",
+        videoSrc: "videos/wizard.mp4",
         price: "₺2.250",
         trade: "Takas Var / Açık",
         details: [
@@ -220,19 +247,9 @@
         ]
       },
       {
-        badge: "İlan #3 • Görsel İlan",
-        title: "X-Suit Envanterli Hesap",
-        price: "₺1.400",
-        trade: "Takas Var / Açık",
-        details: [
-          "Envanterde 1 yıldızlı X-Suit[span_0](start_span)[span_0](end_span)",
-          "Yükseltilebilir / özel kaplama görünümleri[span_1](start_span)[span_1](end_span)",
-          "Detaylı video için WhatsApp'tan yazabilirsiniz"
-        ]
-      },
-      {
-        badge: "İlan #4 • Video İlan",
+        badge: "Video İlan #3 • Video İnceleme",
         title: "Dalgaların Şefkati M416 Hesabı",
+        videoSrc: "videos/dalgalarin-sefkati.mov",
         price: "₺1.350",
         trade: "Takas Var / Açık",
         details: [
@@ -255,6 +272,10 @@
       card.className = "card";
       card.innerHTML = `
         <div>
+          <div class="video-box">
+            <video src="${item.videoSrc}" controls preload="metadata" playsinline></video>
+          </div>
+          <div class="video-note">Video dosyası: <strong>${item.videoSrc}</strong></div>
           <span class="badge">${item.badge}</span>
           <h2>${item.title}</h2>
           <ul class="details">
