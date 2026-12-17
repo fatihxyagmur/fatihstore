@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>FATİH STORE | PUBG Mobile Satış, Takas &amp; Canlı Sohbet</title>
+  <title>FATİH STORE | PUBG Mobile Satış, Takas &amp; İletişim</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-dark: #070511;
-      --bg-card: rgba(20, 14, 38, 0.82);
-      --bg-card-solid: #140e26;
+      --bg-card: rgba(20, 14, 38, 0.84);
       --purple-1: #8b5cf6;
       --purple-2: #a855f7;
       --purple-glow: rgba(139, 92, 246, 0.45);
@@ -21,7 +20,7 @@
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
       --border: rgba(139, 92, 246, 0.28);
-      --border-strong: rgba(168, 85, 247, 0.6);
+      --border-strong: rgba(168, 85, 247, 0.62);
       --radius-lg: 18px;
       --radius-md: 12px;
       --radius-sm: 8px;
@@ -91,7 +90,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(7, 5, 17, 0.85);
+      background: rgba(7, 5, 17, 0.86);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
@@ -234,7 +233,7 @@
     }
 
     .hero p {
-      max-width: 650px;
+      max-width: 680px;
       margin: 0 auto 1.5rem;
       color: var(--text-muted);
       font-size: 0.98rem;
@@ -378,61 +377,27 @@
       border-color: var(--border-strong);
     }
 
-    .media-wrap {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background: #0b0719;
-      border-bottom: 1px solid var(--border);
-      overflow: hidden;
-    }
-
-    .media-wrap iframe,
-    .media-wrap video {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      display: block;
-    }
-
-    /* Canlı Vitrin Ekranı (Video linki girilene kadar aktif şık vitrin) */
-    .showcase-stage {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-      text-align: center;
+    .media-banner {
+      padding: 1rem 1.1rem;
       background:
-        radial-gradient(circle at 50% 35%, rgba(139, 92, 246, 0.35), transparent 65%),
-        linear-gradient(135deg, #170e30, #090614);
+        radial-gradient(circle at 50% 25%, rgba(139, 92, 246, 0.28), transparent 70%),
+        linear-gradient(135deg, #170e30, #0a0617);
+      border-bottom: 1px solid var(--border);
       position: relative;
     }
 
-    .showcase-highlight {
-      font-family: 'Chakra Petch', sans-serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #fff;
-      text-shadow: 0 0 18px rgba(168, 85, 247, 0.7);
-      margin-bottom: 0.25rem;
+    .banner-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+      flex-wrap: wrap;
     }
 
-    .showcase-sub {
-      font-size: 0.78rem;
-      color: #cbd5e1;
-      max-width: 90%;
-    }
-
-    .media-badge-top {
-      position: absolute;
-      top: 0.65rem;
-      left: 0.65rem;
-      z-index: 4;
+    .pill-dark {
       background: rgba(7, 5, 17, 0.82);
-      border: 1px solid rgba(139, 92, 246, 0.55);
+      border: 1px solid rgba(139, 92, 246, 0.5);
       color: #e9d5ff;
       font-size: 0.72rem;
       font-weight: 700;
@@ -440,18 +405,27 @@
       border-radius: 999px;
     }
 
-    .media-badge-right {
-      position: absolute;
-      top: 0.65rem;
-      right: 0.65rem;
-      z-index: 4;
-      background: rgba(34, 197, 94, 0.2);
-      border: 1px solid rgba(34, 197, 94, 0.55);
+    .pill-green {
+      background: rgba(34, 197, 94, 0.18);
+      border: 1px solid rgba(34, 197, 94, 0.5);
       color: #86efac;
       font-size: 0.72rem;
       font-weight: 700;
       padding: 0.22rem 0.6rem;
       border-radius: 999px;
+    }
+
+    .video-notice {
+      background: rgba(7, 5, 17, 0.68);
+      border: 1px dashed rgba(168, 85, 247, 0.45);
+      border-radius: 10px;
+      padding: 0.65rem 0.8rem;
+      font-size: 0.8rem;
+      color: #e2e8f0;
+    }
+
+    .video-notice strong {
+      color: #c4b5fd;
     }
 
     .card-body {
@@ -553,7 +527,7 @@
     }
 
     .chat-box {
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto;
       background: var(--bg-card);
       border: 1px solid var(--border-strong);
@@ -571,6 +545,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
+      flex-wrap: wrap;
     }
 
     .chat-title {
@@ -584,7 +559,7 @@
     }
 
     .chat-messages {
-      height: 270px;
+      height: 250px;
       overflow-y: auto;
       padding: 1rem;
       display: flex;
@@ -594,8 +569,8 @@
     }
 
     .msg {
-      max-width: 84%;
-      padding: 0.65rem 0.9rem;
+      max-width: 85%;
+      padding: 0.68rem 0.92rem;
       border-radius: 14px;
       font-size: 0.88rem;
       line-height: 1.45;
@@ -628,21 +603,19 @@
       background: rgba(255,255,255,0.06);
       border: 1px solid var(--border);
       color: #e9d5ff;
-      padding: 0.35rem 0.7rem;
+      padding: 0.35rem 0.72rem;
       border-radius: 999px;
       font-size: 0.76rem;
       font-weight: 600;
       cursor: pointer;
     }
 
-    .quick-btn:hover {
-      background: rgba(139, 92, 246, 0.25);
-    }
+    .quick-btn:hover { background: rgba(139, 92, 246, 0.25); }
 
     .chat-form {
       display: flex;
       gap: 0.55rem;
-      padding: 0.85rem 1rem 1rem;
+      padding: 0.85rem 1rem 0.7rem;
     }
 
     .chat-form input {
@@ -656,9 +629,7 @@
       outline: none;
     }
 
-    .chat-form input:focus {
-      border-color: var(--purple-1);
-    }
+    .chat-form input:focus { border-color: var(--purple-1); }
 
     .chat-send-bar {
       display: flex;
@@ -667,6 +638,9 @@
       padding: 0 1rem 1rem;
       justify-content: space-between;
       align-items: center;
+      background: rgba(139, 92, 246, 0.08);
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
     }
 
     .fab-wp {
@@ -730,11 +704,11 @@
       Aktif İlanlar • Satış &amp; Takas Açık
     </div>
     <h1>PUBG Mobile <span class="glow-text">Vitrin &amp; Sohbet</span> Alanı</h1>
-    <p>İlanları incele, sohbet kutusundan mesajını yaz; sistem anında otomatik yanıt versin ve tek tıkla WhatsApp veya TikTok'tan Fatih'e iletsin.</p>
+    <p>Hesapları incele, takas veya satın alma için sohbet kutusundan mesajını yaz. Videolar ve tüm ayrıntılar için <strong>TikTok (@fatihtoprak35)</strong> veya <strong>WhatsApp (+62 851-9825-4217)</strong> üzerinden video gönderebilirim.</p>
     <div class="hero-cta">
-      <a class="btn btn-wp" href="https://wa.me/6285198254217?text=Merhaba%2C%20Fatih%20Store%20hesaplar%C4%B1%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener">💬 WhatsApp (+62 851-9825-4217)</a>
+      <a class="btn btn-wp" href="https://wa.me/6285198254217?text=Merhaba%20Fatih%2C%20Fatih%20Store%20hesaplar%C4%B1%20i%C3%A7in%20yaz%C4%B1yorum.%20Video%20ve%20ayr%C4%B1nt%C4%B1%20alabilir%20miyim%3F" target="_blank" rel="noopener">💬 WhatsApp (+62 851-9825-4217)</a>
       <a class="btn btn-tt" href="https://www.tiktok.com/@fatihtoprak35" target="_blank" rel="noopener">🎵 TikTok (@fatihtoprak35)</a>
-      <a class="btn btn-ghost" href="#sohbet">💭 Sohbete Git</a>
+      <a class="btn btn-ghost" href="#sohbet">💭 Sohbete Yaz</a>
     </div>
 
     <div class="stats-grid">
@@ -747,12 +721,12 @@
         <div class="stat-lbl">Takas Açık</div>
       </div>
       <div class="stat-card">
-        <div class="stat-val">Anında</div>
-        <div class="stat-lbl">Otomatik Sohbet</div>
+        <div class="stat-val">WP / TT</div>
+        <div class="stat-lbl">Video Gönderimi</div>
       </div>
       <div class="stat-card">
         <div class="stat-val">7/24</div>
-        <div class="stat-lbl">WP &amp; TikTok</div>
+        <div class="stat-lbl">Hızlı İletişim</div>
       </div>
     </div>
   </section>
@@ -779,33 +753,32 @@
       <div class="chat-header">
         <div class="chat-title">
           <span class="pulse-dot"></span>
-          Fatih Store Canlı &amp; Otomatik Sohbet
+          Fatih Store Sohbet &amp; Mesaj Gönderici
         </div>
-        <span style="font-size:0.76rem;color:#cbd5e1;">WP: +62 851-9825-4217</span>
+        <span style="font-size:0.76rem;color:#cbd5e1;">WP: +62 851-9825-4217 • TT: @fatihtoprak35</span>
       </div>
 
       <div class="chat-messages" id="chat-messages">
         <div class="msg msg-bot">
-          Selam! Fatih Store sohbetine hoş geldin. Hangi hesapla ilgileniyorsun, takas mı düşünüyorsun yoksa fiyat mı soracaksın? Yaz, hemen yanıtlayayım ve istersen tek tıkla WhatsApp ya da TikTok'a göndereyim!
+          Hoş geldin! İlgilendiğin hesabı ve takas/satın alma mesajını aşağıya yaz. Mesajını otomatik hazırlayıp anında yanıtlayacağım; alttaki butonlarla doğrudan Fatih'in WhatsApp'ına veya TikTok'una gönderebilirsin. Videoları ve ayrıntıları da TikTok ya da WhatsApp üzerinden atabilirim!
         </div>
       </div>
 
       <div class="quick-replies">
-        <button class="quick-btn" type="button" data-q="Takas var mı?">Takas var mı?</button>
-        <button class="quick-btn" type="button" data-q="ScarFace hesabı ne kadar?">ScarFace ne kadar?</button>
-        <button class="quick-btn" type="button" data-q="Wizard hesabı detayları nedir?">Wizard detayları?</button>
-        <button class="quick-btn" type="button" data-q="İletişim numarası ve TikTok nedir?">WP &amp; TikTok</button>
+        <button class="quick-btn" type="button" data-q="Selam, takas teklifim var ve video/ayrıntı rica ediyorum.">Takas &amp; Video İste</button>
+        <button class="quick-btn" type="button" data-q="ScarFace hesabı için yazıyorum, detay ve fiyat nedir?">ScarFace Bilgisi</button>
+        <button class="quick-btn" type="button" data-q="Wizard hesabı için yazıyorum, takas olur mu?">Wizard Bilgisi</button>
       </div>
 
       <form class="chat-form" id="chat-form">
-        <input type="text" id="chat-input" placeholder="Mesajını buraya yaz (örn: Takas olur mu, fiyat nedir?)..." required />
-        <button class="btn btn-tt" type="submit">Gönder</button>
+        <input type="text" id="chat-input" placeholder="Bana yazmak istediğin mesajı gir..." required />
+        <button class="btn btn-tt" type="submit">Mesajı Hazırla</button>
       </form>
 
       <div class="chat-send-bar">
-        <span style="font-size:0.78rem;color:var(--text-muted);" id="last-msg-preview">Mesajını doğrudan dışarıya da gönderebilirsin:</span>
+        <span style="font-size:0.78rem;color:#e2e8f0;" id="last-msg-preview">Mesajını yaz, alttan tek tıkla gönder:</span>
         <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
-          <a class="btn btn-wp" id="forward-wp" href="https://wa.me/6285198254217" target="_blank" rel="noopener">WhatsApp'a Gönder</a>
+          <a class="btn btn-wp" id="forward-wp" href="https://wa.me/6285198254217?text=Merhaba%20Fatih%2C%20Fatih%20Store%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener">WhatsApp'a Gönder</a>
           <a class="btn btn-tt" id="forward-tt" href="https://www.tiktok.com/@fatihtoprak35" target="_blank" rel="noopener">TikTok'a Git (@fatihtoprak35)</a>
         </div>
       </div>
@@ -817,31 +790,22 @@
   </a>
 
   <footer>
-    &copy; 2026 Fatih Store • WhatsApp: <strong>+62 851-9825-4217</strong> | TikTok: <strong>@fatihtoprak35</strong>
+    &copy; 2026 Fatih Store • Videolar ve ayrıntılar için WhatsApp: <strong>+62 851-9825-4217</strong> | TikTok: <strong>@fatihtoprak35</strong>
   </footer>
 
   <script>
     const WP_NUMBER = "6285198254217";
     const TIKTOK_URL = "https://www.tiktok.com/@fatihtoprak35";
 
-    /*
-      Video eklemek için:
-      - YouTube embed linki varsa embedUrl içine yaz (ör: "https://www.youtube.com/embed/VIDEO_ID")
-      - Kendi GitHub depona video koyarsan videoUrl içine yaz (ör: "videos/scarface.mp4")
-      Boş bırakıldığında üst ekranda bozuk ikon yerine şık vitrin sahnesi görünür.
-    */
     const listings = [
       {
         id: 1,
         badge: "İlan #1 • Lv. 70",
         title: "ScarFace Hesabı",
-        highlight: "Göçebe M416 (Sv.7) • Buz AKM (Sv.7) • Mor AWM (Sv.7)",
         price: "₺2.750",
         trade: "Takas Var / Açık",
         categories: ["m416"],
         tags: ["Sv. 76 Koleksiyoncu 18", "3x Lv.7 Silah", "Mumya"],
-        videoUrl: "",
-        embedUrl: "",
         details: [
           "Sv. 76 Usta Koleksiyoncu 18",
           "Göçebe - M416 (Sv. 7)",
@@ -854,13 +818,10 @@
         id: 2,
         badge: "İlan #2 • Lv. 68",
         title: "Wizard Hesabı (10. Sezon Fatih)",
-        highlight: "Altın Firavun X-Suit • 10. Sezon Fatih • Alan Walker",
         price: "₺2.250",
         trade: "Takas Var / Açık",
         categories: ["xsuit"],
         tags: ["Altın Firavun X-Suit", "10. Sezon Fatih", "Alan Walker"],
-        videoUrl: "",
-        embedUrl: "",
         details: [
           "Altın Firavun Zırh-X (Ölüm duyurusu açık)",
           "10. Sezon Fatih unvanı ve çerçevesi",
@@ -873,13 +834,10 @@
         id: 3,
         badge: "İlan #3 • İnceleme",
         title: "Dalgaların Şefkati M416 Hesabı",
-        highlight: "Dalgaların Şefkati M416 (Sv.2) • S12K (Sv.4) • S1897 (Sv.3)",
         price: "₺1.350",
         trade: "Takas Var / Açık",
         categories: ["m416", "budget"],
         tags: ["M416 Lv.2", "S12K Lv.4", "S1897 Lv.3"],
-        videoUrl: "",
-        embedUrl: "",
         details: [
           "Dalgaların Şefkati - M416 (Sv. 2)",
           "Atomik Tetik - S12K (Sv. 4 - Ölüm duyurusu açık)",
@@ -892,17 +850,14 @@
         id: 4,
         badge: "İlan #4 • X-Suit",
         title: "X-Suit Envanterli Hesap",
-        highlight: "1 Yıldızlı X-Suit • Özel Envanter & Kaplamalar",
         price: "₺1.400",
         trade: "Takas Var / Açık",
         categories: ["xsuit", "budget"],
         tags: ["X-Suit 1★", "Özel Kaplamalar", "Takas Açık"],
-        videoUrl: "",
-        embedUrl: "",
         details: [
           "Envanterde 1 yıldızlı X-Suit",
           "Yükseltilebilir ve özel kaplama görünümleri",
-          "Detaylı bilgi ve takas için WhatsApp'tan yazabilirsiniz"
+          "Videolar ve ayrıntılar için TikTok veya WhatsApp'tan yazabilirsiniz"
         ]
       }
     ];
@@ -916,39 +871,11 @@
       return `https://wa.me/${WP_NUMBER}?text=${encodeURIComponent(text)}`;
     }
 
-    function createMediaMarkup(item) {
-      if (item.embedUrl) {
-        return `
-          <div class="media-wrap">
-            <span class="media-badge-top">${item.badge}</span>
-            <span class="media-badge-right">Takas Açık</span>
-            <iframe src="${item.embedUrl}" allowfullscreen loading="lazy"></iframe>
-          </div>`;
-      }
-      if (item.videoUrl) {
-        return `
-          <div class="media-wrap">
-            <span class="media-badge-top">${item.badge}</span>
-            <span class="media-badge-right">Takas Açık</span>
-            <video src="${item.videoUrl}" controls preload="metadata" playsinline></video>
-          </div>`;
-      }
-      return `
-        <div class="media-wrap">
-          <span class="media-badge-top">${item.badge}</span>
-          <span class="media-badge-right">Takas Açık</span>
-          <div class="showcase-stage">
-            <div class="showcase-highlight">${item.title}</div>
-            <div class="showcase-sub">${item.highlight}</div>
-          </div>
-        </div>`;
-    }
-
     function renderListings() {
       const query = searchInput.value.trim().toLowerCase();
       const filtered = listings.filter(item => {
         const matchFilter = activeFilter === "all" || item.categories.includes(activeFilter);
-        const haystack = [item.title, item.badge, item.highlight, ...item.tags, ...item.details].join(" ").toLowerCase();
+        const haystack = [item.title, item.badge, ...item.tags, ...item.details].join(" ").toLowerCase();
         const matchSearch = !query || haystack.includes(query);
         return matchFilter && matchSearch;
       });
@@ -960,11 +887,19 @@
       }
 
       filtered.forEach(item => {
-        const waText = `Merhaba Fatih, Fatih Store'daki "${item.title}" (${item.price} - ${item.trade}) ilanı için yazıyorum.`;
+        const waText = `Merhaba Fatih, Fatih Store'daki "${item.title}" (${item.price} - ${item.trade}) ilanı için yazıyorum. Video ve ayrıntı atabilir misin?`;
         const card = document.createElement("article");
         card.className = "card";
         card.innerHTML = `
-          ${createMediaMarkup(item)}
+          <div class="media-banner">
+            <div class="banner-top">
+              <span class="pill-dark">${item.badge}</span>
+              <span class="pill-green">${item.trade}</span>
+            </div>
+            <div class="video-notice">
+              🎥 <strong>Videolar ve ayrıntılar</strong> için <strong>TikTok (@fatihtoprak35)</strong> veya <strong>WhatsApp (+62 851-9825-4217)</strong> üzerinden yazabilirsiniz.
+            </div>
+          </div>
           <div class="card-body">
             <div>
               <h2 class="card-title">${item.title}</h2>
@@ -1002,32 +937,11 @@
 
     searchInput.addEventListener("input", renderListings);
 
-    /* Otomatik Sohbet & Dış Yönlendirme */
     const chatMessages = document.getElementById("chat-messages");
     const chatForm = document.getElementById("chat-form");
     const chatInput = document.getElementById("chat-input");
     const forwardWp = document.getElementById("forward-wp");
     const lastMsgPreview = document.getElementById("last-msg-preview");
-
-    function getAutoReply(text) {
-      const t = text.toLowerCase();
-      if (t.includes("takas")) {
-        return "Evet, tüm ilanlarımızda takas açık! Hesabındaki setleri ve yükseltilebilir silahları yazarsan hemen değerlendirebiliriz. İstersen alttaki WhatsApp butonundan direkt Fatih'e iletebilirsin.";
-      }
-      if (t.includes("scarface")) {
-        return "ScarFace Hesabı (Lv. 70) fiyatı ₺2.750 ve takas açık. Göçebe M416 (Sv.7), Buz AKM (Sv.7), Mor AWM (Sv.7) ve Mumya ifadesi bulunuyor.";
-      }
-      if (t.includes("wizard") || t.includes("fatih")) {
-        return "Wizard Hesabı (Lv. 68, 10. Sezon Fatih) fiyatı ₺2.250 ve takas açık. Altın Firavun X-Suit ve Alan Walker T-Shirt öne çıkan parçalar arasında.";
-      }
-      if (t.includes("dalga") || t.includes("1350") || t.includes("1.350")) {
-        return "Dalgaların Şefkati M416 Hesabı ₺1.350 ve takas açık. M416 (Sv.2), S12K (Sv.4), S1897 (Sv.3) ve The Walking Dead tişörtleri mevcut.";
-      }
-      if (t.includes("wp") || t.includes("whatsapp") || t.includes("numara") || t.includes("tiktok") || t.includes("tt")) {
-        return "WhatsApp numaramız: +62 851-9825-4217 ve TikTok hesabımız: @fatihtoprak35. Mesajını alttaki butonlarla doğrudan gönderebilirsin!";
-      }
-      return "Mesajın alındı! Tüm hesaplarda satış ve takas imkanı var. Net dönüş almak için alttaki 'WhatsApp'a Gönder' veya 'TikTok'a Git (@fatihtoprak35)' butonuna basarak Fatih'e ulaşabilirsin.";
-    }
 
     function sendChatMessage(text) {
       const clean = text.trim();
@@ -1038,18 +952,19 @@
       userDiv.textContent = clean;
       chatMessages.appendChild(userDiv);
 
-      const replyText = getAutoReply(clean);
+      const formattedWpMsg = `Merhaba Fatih (Fatih Store), mesajım: "${clean}" — Videolar ve ayrıntılar için yazıyorum.`;
+      forwardWp.href = buildWaUrl(formattedWpMsg);
+      lastMsgPreview.textContent = `Gönderime hazır: "${clean}"`;
+
       setTimeout(() => {
         const botDiv = document.createElement("div");
         botDiv.className = "msg msg-bot";
-        botDiv.textContent = replyText;
+        botDiv.textContent = `Mesajın hazırlandı! Tüm ilanlarda satış ve takas açık. Videoları ve ayrıntıları TikTok (@fatihtoprak35) ya da WhatsApp (+62 851-9825-4217) üzerinden atabilirim; alttaki 'WhatsApp'a Gönder' veya 'TikTok'a Git' butonuyla doğrudan ulaşabilirsin.`;
         chatMessages.appendChild(botDiv);
         chatMessages.scrollTop = chatMessages.scrollHeight;
-      }, 250);
+      }, 220);
 
       chatMessages.scrollTop = chatMessages.scrollHeight;
-      forwardWp.href = buildWaUrl(`Merhaba Fatih (Fatih Store): ${clean}`);
-      lastMsgPreview.textContent = `Hazır mesaj: "${clean}"`;
     }
 
     chatForm.addEventListener("submit", (e) => {
